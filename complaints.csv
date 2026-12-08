@@ -1,0 +1,101 @@
+complaint,category
+Money was deducted but the payment failed,Payment Issue
+My card was charged but the order was not confirmed,Payment Issue
+The payment transaction failed during checkout,Payment Issue
+I was charged twice for the same order,Payment Issue
+Payment is showing pending after money was deducted,Payment Issue
+I cannot complete payment using my debit card,Payment Issue
+My credit card payment keeps getting declined,Payment Issue
+The transaction was unsuccessful but my account was charged,Payment Issue
+Online payment is not going through,Payment Issue
+I paid for the order but it still shows unpaid,Payment Issue
+The payment page failed after I entered my card details,Payment Issue
+My bank account was debited but payment status shows failed,Payment Issue
+The transaction failed while purchasing the product,Payment Issue
+I am unable to pay using the online payment option,Payment Issue
+Payment failed even though there is enough balance in my account,Payment Issue
+The amount was deducted twice for one purchase,Payment Issue
+My payment is stuck in pending status,Payment Issue
+Card payment failed while placing my order,Payment Issue
+The amount has been charged but the purchase was not completed,Payment Issue
+Why is my successful payment showing as failed,Payment Issue
+My order has not arrived yet,Delivery Issue
+The package is delayed by several days,Delivery Issue
+My shipment has still not been delivered,Delivery Issue
+The courier delivered my package to the wrong address,Delivery Issue
+The expected delivery date has already passed,Delivery Issue
+My parcel is still showing in transit,Delivery Issue
+The delivery status has not changed for three days,Delivery Issue
+My order was supposed to arrive yesterday but it did not,Delivery Issue
+The package has not reached my address,Delivery Issue
+My shipment is taking too long to arrive,Delivery Issue
+The courier has not delivered my order yet,Delivery Issue
+My order delivery is delayed,Delivery Issue
+The tracking information says delivered but I did not receive anything,Delivery Issue
+I received a delivery notification but there is no package,Delivery Issue
+My parcel was sent to the wrong location,Delivery Issue
+The tracking status is not being updated,Delivery Issue
+My order is stuck at the distribution center,Delivery Issue
+I have been waiting for my package for a week,Delivery Issue
+The courier did not attempt delivery,Delivery Issue
+My product has still not arrived after the promised date,Delivery Issue
+The mobile application crashes whenever I open it,Technical Issue
+The website displays a server error,Technical Issue
+The checkout page is not loading,Technical Issue
+The application freezes after I log in,Technical Issue
+The website keeps crashing when I try to place an order,Technical Issue
+I get an error message whenever I open the app,Technical Issue
+The mobile app is not working properly,Technical Issue
+The website becomes unresponsive during checkout,Technical Issue
+The application closes automatically after opening,Technical Issue
+I cannot load the product page on the website,Technical Issue
+The app shows a network error even though my internet works,Technical Issue
+The website is loading very slowly,Technical Issue
+The application screen becomes blank after login,Technical Issue
+The checkout button is not working,Technical Issue
+I am getting an unexpected error on the website,Technical Issue
+The app freezes when I try to make a purchase,Technical Issue
+The website does not open on my browser,Technical Issue
+The mobile application is stuck on the loading screen,Technical Issue
+I cannot complete checkout because the page keeps crashing,Technical Issue
+The app stops responding when I select a product,Technical Issue
+My refund has not been credited yet,Refund Issue
+I cancelled my order but have not received the refund,Refund Issue
+The refund is still pending after several days,Refund Issue
+I received only part of my refund amount,Refund Issue
+My refund request has not been processed,Refund Issue
+I returned the product but the money has not been returned,Refund Issue
+The refund amount is missing from my bank account,Refund Issue
+I am still waiting for my money back after cancellation,Refund Issue
+The company confirmed my refund but I have not received it,Refund Issue
+My returned order has not been refunded,Refund Issue
+When will I receive the refund for my cancelled order,Refund Issue
+The refund amount credited is incorrect,Refund Issue
+I requested a refund last week but it is still pending,Refund Issue
+My money has not been returned after I sent the product back,Refund Issue
+The refund status says completed but I did not get the money,Refund Issue
+I need a refund for the product I returned,Refund Issue
+My cancellation refund has not reached my account,Refund Issue
+The refund process is taking too long,Refund Issue
+I was promised a refund but the amount has not been credited,Refund Issue
+I want my money back for the returned item,Refund Issue
+I cannot log in to my account,Account Issue
+I forgot my password and cannot access my account,Account Issue
+My account has been locked,Account Issue
+I am not receiving the login OTP,Account Issue
+My password reset link is not working,Account Issue
+I cannot access my profile,Account Issue
+The system says my account does not exist,Account Issue
+I am unable to reset my password,Account Issue
+My login credentials are being rejected,Account Issue
+I cannot sign in even with the correct password,Account Issue
+My account was disabled unexpectedly,Account Issue
+I am unable to verify my account,Account Issue
+The OTP for account verification never arrived,Account Issue
+I cannot update my account password,Account Issue
+My account is blocked and I need access,Account Issue
+I am having trouble signing into my profile,Account Issue
+The website says my username is invalid,Account Issue
+I cannot recover my account using my email,Account Issue
+My account verification keeps failing,Account Issue
+I need help unlocking my account,Account Issue
